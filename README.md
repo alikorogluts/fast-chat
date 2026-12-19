@@ -6,6 +6,14 @@
 
 Full-stack real-time messaging application built with React, TypeScript, ASP.NET Core, SignalR and SQL Server. The browser client and server are maintained together in this public repository.
 
+## Interface screenshots
+
+Real screenshots of the public [Fast Chat application](https://fastchat.runasp.net), with empty account fields.
+
+| Sign in | Registration |
+| --- | --- |
+| [![Fast Chat sign in](docs/screenshots/login.jpg)](docs/screenshots/login.jpg) | [![Fast Chat registration](docs/screenshots/register.jpg)](docs/screenshots/register.jpg) |
+
 ## Features
 
 - Email verification, account registration, sign-in and password recovery.
