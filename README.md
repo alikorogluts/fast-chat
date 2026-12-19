@@ -1,6 +1,8 @@
 # Fast Chat
 
-[![Build](https://github.com/alikorogluts/Chat-App/actions/workflows/build.yml/badge.svg)](https://github.com/alikorogluts/Chat-App/actions/workflows/build.yml)
+**[Live application →](https://fastchat.runasp.net)**
+
+[![Build](https://github.com/alikorogluts/fast-chat/actions/workflows/build.yml/badge.svg)](https://github.com/alikorogluts/fast-chat/actions/workflows/build.yml)
 
 Full-stack real-time messaging application built with React, TypeScript, ASP.NET Core, SignalR and SQL Server. The browser client and server are maintained together in this public repository.
 
