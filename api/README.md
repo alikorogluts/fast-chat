@@ -1,10 +1,10 @@
 # Fast Chat API
 
-[![Build](https://github.com/alikorogluts/Chat-App/actions/workflows/build.yml/badge.svg)](https://github.com/alikorogluts/Chat-App/actions/workflows/build.yml)
+[![Build](https://github.com/alikorogluts/fast-chat/actions/workflows/build.yml/badge.svg)](https://github.com/alikorogluts/fast-chat/actions/workflows/build.yml)
 
 ASP.NET Core 10 backend for the [Fast Chat React client](../README.md), maintained in the same repository. HTTP endpoints persist conversations to SQL Server. SignalR delivers events to the recipient’s authenticated devices.
 
-[Account endpoints](chatApi/Controllers/AccountController.cs) · [Messaging](chatApi/Controllers/MessageController.cs) · [Moderation](chatApi/Controllers/AdminController.cs) · [React integration](https://github.com/alikorogluts/Chat-App#integration-notes)
+[Account endpoints](chatApi/Controllers/AccountController.cs) · [Messaging](chatApi/Controllers/MessageController.cs) · [Moderation](chatApi/Controllers/AdminController.cs) · [React integration](https://github.com/alikorogluts/fast-chat#integration-notes)
 
 ## Web client contract
 
